@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2화 장면6 칭다오 공항 급한 준호</title><style>*{box-sizing:border-box}body{margin:0;background:#faf7f2;color:#222;font-family:system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:20px;max-width:480px;margin:auto}
+h1{font-size:22px;margin:4px 0 20px;word-break:keep-all}small{color:#777}a{color:#c0392b}
+.c{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 6px #0001}
+.r{display:flex;align-items:center;gap:12px}.p{width:56px;height:56px;border-radius:50%;border:0;background:#c0392b;color:#fff;font-size:22px;flex:none}
+.n{flex:1;font-weight:700;font-size:18px}.n small{display:block;font-weight:400;font-size:13px}
+.d{text-decoration:none;border:1px solid #ddd;border-radius:10px;padding:8px 10px;color:#444;font-size:14px;white-space:nowrap}
+input[type=range]{width:100%;margin:12px 0 0;accent-color:#c0392b}.t{font-size:12px;color:#888;text-align:right}
+.b{display:block;background:#fff;border-radius:14px;padding:16px;margin-bottom:10px;text-decoration:none;color:#222;font-weight:600}
+nav{display:flex;justify-content:space-between;margin-top:18px;font-size:15px}</style></head><body><small>칭다오 여행 중국어 · 2화</small><h1>장면6 칭다오 공항 급한 준호</h1><div class="c"><div class="r"><button class="p" aria-label="더빙 재생">▶</button><div class="n">더빙<small>만화 대사를 연기로</small></div><a class="d" href="ep2-s6-dub.m4a" download="2화-장면6 칭다오 공항 급한 준호 더빙.m4a">⬇ 저장</a></div><input type="range" min="0" max="100" value="0" aria-label="재생 위치"><div class="t"></div><audio preload="metadata" src="ep2-s6-dub.m4a"></audio></div><div class="c"><div class="r"><button class="p" aria-label="따라말하기 재생">▶</button><div class="n">따라말하기<small>한 문장씩 따라 하기</small></div><a class="d" href="ep2-s6-rep.m4a" download="2화-장면6 칭다오 공항 급한 준호 따라말하기.m4a">⬇ 저장</a></div><input type="range" min="0" max="100" value="0" aria-label="재생 위치"><div class="t"></div><audio preload="metadata" src="ep2-s6-rep.m4a"></audio></div><div class="c"><div class="r"><button class="p" aria-label="해설 재생">▶</button><div class="n">해설<small>문장·단어·팁</small></div><a class="d" href="ep2-s6-exp.m4a" download="2화-장면6 칭다오 공항 급한 준호 해설.m4a">⬇ 저장</a></div><input type="range" min="0" max="100" value="0" aria-label="재생 위치"><div class="t"></div><audio preload="metadata" src="ep2-s6-exp.m4a"></audio></div><nav><a href="s5.html">‹ 장면5</a><a href="index.html">목록</a><a href="s7.html">장면7 ›</a></nav><script>const f=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'';
+const all=[...document.querySelectorAll('.c')];
+all.forEach(c=>{const a=c.querySelector('audio'),b=c.querySelector('.p'),r=c.querySelector('input'),t=c.querySelector('.t');
+b.onclick=()=>a.paused?a.play():a.pause();
+a.onplay=()=>{all.forEach(o=>{const x=o.querySelector('audio');if(x!==a)x.pause()});b.textContent='❚❚'};
+a.onpause=()=>b.textContent='▶';
+a.ontimeupdate=a.onloadedmetadata=()=>{r.value=a.currentTime/a.duration*100||0;t.textContent=f(a.currentTime)+' / '+f(a.duration)};
+r.oninput=()=>{if(a.duration)a.currentTime=r.value/100*a.duration}});</script></body></html>
